@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import Marquee from "@/components/Marquee";
 import Intro from "@/components/Intro";
 import Lens from "@/components/Lens";
+import { bakerEducation } from "@/content/practices";
 import "@/styles/home.css";
 
 export default function Home() {
@@ -84,7 +85,7 @@ export default function Home() {
       <div>
         <h2 className="sec rv">The person on the first call is the person in the room.</h2>
         <div className="people rv mt56">
-          <div className="person"><div className="ph has"><img src="/people/baker-smith.jpg" alt="Baker Smith" loading="lazy" /></div><h3>Baker Smith</h3><div className="r">Managing Director</div><p>Baker Smith has more than 30 years in crisis management, turnaround planning and strategic advice to owners, lenders, creditors and investors. He has led more than four hundred turnaround teams for companies from a few million to several billion dollars in revenue, serving as CEO, CRO, COO, trustee and director. A Certified Turnaround Professional, he is a past president of the Association of Certified Turnaround Professionals and a past vice president of the Turnaround Management Association. U.S. Naval Academy; MBA, Northeastern; JD, Suffolk; LLM, Georgetown.</p></div>
+          <div className="person"><div className="ph has"><img src="/people/baker-smith.jpg" alt="Baker Smith" loading="lazy" /></div><h3>Baker Smith</h3><div className="r">Managing Director</div><p>Baker Smith has more than 30 years in crisis management, turnaround planning and strategic advice to owners, lenders, creditors and investors. He has led more than four hundred turnaround teams for companies from a few million to several billion dollars in revenue, serving as CEO, CRO, COO, trustee and director. A Certified Turnaround Professional, he is a past president of the Association of Certified Turnaround Professionals and a past vice president of the Turnaround Management Association.</p><ul className="edu">{bakerEducation.map((e) => (<li key={e}>{e}</li>))}</ul></div>
         </div>
       </div>
     </div>

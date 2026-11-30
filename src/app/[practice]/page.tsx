@@ -181,7 +181,7 @@ export default async function PracticePage({ params }: { params: Promise<{ pract
           <div className="grid">
             <div className="label">The managing director</div>
             <div className="ppartner">
-              <div className="person rv"><div className={`ph ${p.partner.photo ? "has" : ""}`}>{p.partner.photo && <img src={p.partner.photo} alt={p.partner.name} loading="lazy" />}</div><h3>{p.partner.name}</h3><div className="r">{p.partner.role}</div><p>{p.partner.bio}</p></div>
+              <div className="person rv"><div className={`ph ${p.partner.photo ? "has" : ""}`}>{p.partner.photo && <img src={p.partner.photo} alt={p.partner.name} loading="lazy" />}</div><h3>{p.partner.name}</h3><div className="r">{p.partner.role}</div><p>{p.partner.bio}</p>{p.partner.education && <ul className="edu">{p.partner.education.map((e) => (<li key={e}>{e}</li>))}</ul>}</div>
             </div>
           </div>
         </section>
